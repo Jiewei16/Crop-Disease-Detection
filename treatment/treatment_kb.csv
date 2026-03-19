@@ -1,0 +1,21 @@
+disease,crop,health_status,symptoms,cause,treatment_chemical,treatment_organic,prevention,notes
+Banana_Cordana,Banana,Diseased,Brown leaf spots with yellow margins,Fungal infection (Cordana musae),Apply Mancozeb 0.25%,Neem oil spray,Remove infected leaves and improve drainage,Common in humid conditions
+Banana_Healthy,Banana,Healthy,No visible symptoms,None,None required,None required,Maintain proper nutrition and irrigation,Healthy plant
+Banana_Panama,Banana,Diseased,Yellowing and wilting leaves,Fungal infection (Fusarium wilt),Use resistant varieties,Trichoderma soil treatment,Use clean planting material,Soil-borne disease
+Banana_Pestalotiopsis,Banana,Diseased,Leaf blight and necrotic patches,Fungal infection (Pestalotiopsis spp.),Apply Chlorothalonil,Neem-based fungicide,Avoid water stress and overcrowding,Often stress-related
+Groundnut_EarlyLeafSpot,Groundnut,Diseased,Small brown spots on leaves,Fungal infection (Cercospora arachidicola),Apply Carbendazim,Neem extract,Crop rotation and field sanitation,Early-stage disease
+Groundnut_Healthy,Groundnut,Healthy,No visible symptoms,None,None required,None required,Proper fertilization and irrigation,Healthy plant
+Groundnut_NutrientDeficiency,Groundnut,Diseased,Yellowing or stunted growth,Lack of essential nutrients,Apply balanced NPK fertilizer,Compost or organic manure,Soil testing and nutrient management,Non-infectious condition
+Groundnut_Rust,Groundnut,Diseased,Reddish-brown pustules on leaves,Fungal infection (Puccinia arachidis),Apply Mancozeb,Neem oil spray,Remove infected debris,Spreads rapidly in wet weather
+Papaya_Healthy,Papaya,Healthy,No visible symptoms,None,None required,None required,Maintain field hygiene,Healthy plant
+Papaya_Mite disease,Papaya,Diseased,Leaf curling and yellowing,Mite infestation,Apply Miticides,Soap water spray,Regular field monitoring,Pest-related disease
+Papaya_Mosaic,Papaya,Diseased,Mosaic patterns on leaves,Viral infection,None available,Remove infected plants,Control aphids,Highly contagious
+Papaya_Ringspot,Papaya,Diseased,Ring-shaped spots on fruit,Viral infection,None available,Remove infected plants,Use resistant varieties,Major papaya disease
+Rice_Bacterialblight,Rice,Diseased,Water-soaked lesions on leaves,Bacterial infection (Xanthomonas oryzae),Apply Copper-based bactericide,None available,Use resistant varieties,Seed-borne disease
+Rice_Brownspot,Rice,Diseased,Brown circular spots on leaves,Fungal infection (Bipolaris oryzae),Apply Mancozeb 0.25%,Neem extract,Proper drainage and nutrition,Common in poor soils
+rice_healthy,Rice,Healthy,No visible symptoms,None,None required,None required,Balanced fertilization,Healthy plant
+Rice_Tungro,Rice,Diseased,Yellow-orange discoloration,Viral infection transmitted by leafhoppers,None available,Remove infected plants,Control insect vectors,Severe yield loss
+Rubber_Birds_eye,Rubber,Diseased,Circular leaf spots,Fungal infection (Drechslera spp.),Apply Copper fungicide,Neem oil,Improve air circulation,Common leaf disease
+Rubber_Healthy,Rubber,Healthy,No visible symptoms,None,None required,None required,Good plantation management,Healthy plant
+Rubber_Pesta,Rubber,Diseased,Leaf blight symptoms,Fungal infection,Apply Carbendazim,Neem-based fungicide,Avoid excessive moisture,Stress-related disease
+Rubber_Powdery_mildew,Rubber,Diseased,White powdery growth on leaves,Fungal infection (Oidium spp.),Apply Sulfur fungicide,Baking soda spray,Ensure proper spacing,Common in dry seasons

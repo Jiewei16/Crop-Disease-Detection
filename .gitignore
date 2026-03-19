@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+venv/
+# Ignore large datasets
+data/
+# Ignore huge model weights if they are over 100MB
+*.pt
+*.pth
