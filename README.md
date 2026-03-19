@@ -8,12 +8,12 @@ The core challenge addressed here is "Black Box" AI; by integrating **Explainabl
 ---
 
 ## Technical Stack
-* **Programming:** Python 3.10+
-* **Deep Learning:** PyTorch, Torchvision, YOLOv8
+* **Programming:** Python 3.12.12
+* **Deep Learning:** PyTorch, Torchvision, CNN Transfer Learning (ResNet18, MobileNetV2, Custom Train from Scratch CNN)
 * **Data Science:** NumPy, Pandas, Scikit-learn
 * **XAI Techniques:** Grad-CAM (Gradient-weighted Class Activation Mapping)
 * **Environment:** Anaconda on Windows 11
-* **Hardware Acceleration:** Trained on **NVIDIA GeForce RTX 5050 GPU** (CUDA 12.x)
+* **Hardware Acceleration:** Trained on **NVIDIA GeForce RTX 5050 GPU** (CUDA 12.8)
 
 ---
 
